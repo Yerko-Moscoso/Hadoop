@@ -83,6 +83,9 @@ services:
 
   spark-master:
     image: bde2020/spark-master:2.4.0-hadoop2.7
+    volumes:
+      - ./proyecto_vuelos/spark:/app:ro
+      - ./proyecto_vuelos/datos:/datos
     container_name: spark-master
     restart: unless-stopped
     ports:
