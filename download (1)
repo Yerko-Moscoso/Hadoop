@@ -1,0 +1,12 @@
+# Datos generados en ejecucion (los ejemplos versionados van en ejemplos_json/)
+datos/
+# Credenciales: NUNCA subir claves de Google ni de AWS
+*.pem
+*credenciales*.json
+*service-account*.json
+sheets-sa.json
+.env
+# Python
+__pycache__/
+*.pyc
+.venv/
